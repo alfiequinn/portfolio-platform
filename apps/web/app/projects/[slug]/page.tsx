@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { projects } from "../../../content/projects";
+import { BackLink } from "@/components/BackLink";
 
 export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
     
@@ -17,8 +18,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         // render project details
     return (
         <main>
+            <BackLink href="/projects">All projects</BackLink>
             <h1>{project.title}</h1>
-            <p className="mt-4">{project.shortDescription}</p>
+            <p className="mt-4 max-w-prose">{project.shortDescription}</p>
 
             <section className="mt-6">
                 <h2 className="font-semibold">Tech</h2>

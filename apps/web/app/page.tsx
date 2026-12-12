@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main>
       <h1 className="text-3xl font-bold">Alfie Quinn</h1>
-      <p className="mt-4">
+      <p className="mt-4 max-w-prose">
         Graduate software engineering portfolio. I’m building this platform to
         showcase projects, document decisions, and demonstrate self-hosting and DevOps.
       </p>

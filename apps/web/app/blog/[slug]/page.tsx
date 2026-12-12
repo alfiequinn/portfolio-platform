@@ -7,6 +7,7 @@ import { Figure } from "@/components/Figure";
 import { ImageGrid } from "@/components/ImageGrid";
 import rehypePrettyCode from "rehype-pretty-code";
 import { BlogImage } from "@/components/BlogImage";
+import { BackLink } from "@/components/BackLink";
 
 export async function generateStaticParams() {
   const posts = await getAllPostMeta();
@@ -50,7 +51,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   });
 
   return (
-    <main>
+    <main className="mx-auto max-w-3xl">
+      <BackLink href="/blog">All posts</BackLink>
       <h1>{frontmatter.title}</h1>
       <p className="mt-2 text-sm opacity-80">{frontmatter.date}</p>
       <br />

@@ -5,7 +5,7 @@ export default function ProjectsPage() {
   return (
     <main>
       <h1>Projects</h1>
-      <ul className="mt-6 space-y-4">
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2">
         {projects.map((p) => (
           <li key={p.slug}>
             <CardLink href={`/projects/${p.slug}`} title={p.title}>
