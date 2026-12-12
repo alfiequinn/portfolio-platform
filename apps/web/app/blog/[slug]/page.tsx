@@ -51,7 +51,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   return (
     <main>
-      <h1 className="text-2xl font-bold">{frontmatter.title}</h1>
+      <h1>{frontmatter.title}</h1>
       <p className="mt-2 text-sm opacity-80">{frontmatter.date}</p>
       <br />
 

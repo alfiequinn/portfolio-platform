@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <main className="p-8 max-w-3xl mx-auto">
+    <main>
       <h1 className="text-3xl font-bold">Alfie Quinn</h1>
       <p className="mt-4">
         Graduate software engineering portfolio. I’m building this platform to

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono} from "next/font/google";
 import "./globals.css";
-import Link from "next/link";
+import { NavLink } from "@/components/NavLink";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,16 +20,17 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
-        <header className="border-b">
-          <nav className="max-w-6xl mx-auto p-4 flex gap-4">
-            <Link href="/">Home</Link>
-            <Link href="/projects">Projects</Link>
-            <Link href="/blog">Blog</Link>
+        {/* One width for the whole site: nav and page content line up, and nothing jumps between pages. */}
+        <header className="border-b border-border">
+          <nav className="max-w-3xl mx-auto px-6 py-4 flex gap-6">
+            <NavLink href="/">Home</NavLink>
+            <NavLink href="/projects">Projects</NavLink>
+            <NavLink href="/blog">Blog</NavLink>
           </nav>
         </header>
-        <div className="max-w-6xl mx-auto p-6">{children}</div>
+        <div className="max-w-3xl mx-auto px-6 py-8">{children}</div>
       </body>
     </html>
   );

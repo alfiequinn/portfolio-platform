@@ -17,7 +17,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         // render project details
     return (
         <main>
-            <h1 className="text-2xl font-bold">{project.title}</h1>
+            <h1>{project.title}</h1>
             <p className="mt-4">{project.shortDescription}</p>
 
             <section className="mt-6">
