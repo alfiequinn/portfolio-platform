@@ -9,7 +9,6 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "-": "^0.0.1",
     "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
     "next": "16.1.4",
