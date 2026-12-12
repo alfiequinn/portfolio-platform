@@ -53,11 +53,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   return (
     <main className="mx-auto max-w-3xl">
       <BackLink href="/blog">All posts</BackLink>
-      <h1>{frontmatter.title}</h1>
+      <h1 className="text-3xl">{frontmatter.title}</h1>
       <p className="mt-2 text-sm opacity-80">{frontmatter.date}</p>
-      <br />
 
-      <article className="prose dark:prose-invert max-w-none">
+      {/* Headings sit closer to their own section than to the one above (gap below < paragraph gap). */}
+      <article className="prose dark:prose-invert max-w-none mt-8 prose-h2:mt-8 prose-h2:mb-3 prose-h3:mt-6 prose-h3:mb-2 [&>:first-child]:mt-0">
         {content}
       </article>
     </main>
