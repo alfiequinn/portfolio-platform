@@ -23,7 +23,7 @@ export const projects: Project[] = [
     slug: "bus-web-app",
     title: "Bus Web App",
     shortDescription: "A web app for bus times/routes (MVP in progress).",
-    tech: ["Next.js", "TypeScript", "Tailwind"],
+    tech: ["Next.js", "TypeScript", "FastAPI", "Python"],
     status: "planned",
   },
   {

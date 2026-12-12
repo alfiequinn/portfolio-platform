@@ -1,6 +1,6 @@
 # Portfolio Platform
 
-A monorepo for my personal portfolio website and dev blog
+My personal portfolio website and dev blog (AQ-Base).
 
 ## Goals
 - Digital CV / portfolio site built with Next.js + TypeScript
@@ -10,9 +10,16 @@ A monorepo for my personal portfolio website and dev blog
 
 ## Repo structure
 - `apps/web` - Next.js portfolio site
-- `apps/bus-app` - Bus web app demo (planned)
-- `content/blog` - blog posts (MD/MDX)
+- `apps/web/content/blog` - blog posts (MDX)
+- `apps/web/content/projects.ts` - project data shown on the site
 - `docs` - technical notes and architecture (planned)
+
+`apps/` is kept for tools that belong to the portfolio itself, such as a future blog authoring tool that shares the blog content.
+
+## Related repositories
+Standalone projects live in their own repositories, so each one keeps its own stack, CI and deployment. The portfolio links out to them.
+
+- [Bus Web App](https://github.com/alfiequinn/Bus-Web-App) - Next.js frontend with a Python FastAPI backend
 
 ## Tech Stack (Initial)
 - Next.js (App Router, TypeScript)
