@@ -9,12 +9,15 @@ My personal portfolio website and dev blog (AQ-Base).
 - Space to showcase projects (Bus Web App, 3D printing monitoring & mods)
 
 ## Repo structure
-- `apps/web` - Next.js portfolio site
-- `apps/web/content/blog` - blog posts (MDX)
-- `apps/web/content/projects.ts` - project data shown on the site
-- `docs` - technical notes and architecture (planned)
+The repo is a single Next.js app.
 
-`apps/` is kept for tools that belong to the portfolio itself, such as a future blog authoring tool that shares the blog content.
+- `app/` - pages and routes
+- `components/` - shared React components
+- `content/blog/` - blog posts (MDX)
+- `content/projects.ts` - project data shown on the site
+- `content/roadmap.ts` - the live roadmap on the home page
+- `lib/` - helpers, such as loading blog posts
+- `public/` - static files and blog images
 
 ## Related repositories
 Standalone projects live in their own repositories, so each one keeps its own stack, CI and deployment. The portfolio links out to them.
@@ -28,7 +31,7 @@ Standalone projects live in their own repositories, so each one keeps its own st
 
 ## Development
 ```bash
-cd apps/web
+npm install
 npm run dev
 ```
 Roadmap isn't final and is subject to change!
@@ -43,35 +46,37 @@ Roadmap isn't final and is subject to change!
 - Projects treated as data
 - Blog content rendering correctly
 
-## Phase 2 - Content & Presentation
+## Phase 2 - Content & Presentation - In progress
 **Goal: Make the site feel alive and worth visiting.**
 
-- Blog polish (images, readability, working tags)
+- Blog polish (images :white_check_mark:, readability :white_check_mark:, working tags)
+- AQ-Base rebrand and site-wide styling :white_check_mark:
 - Project pages that tell a story
 - Connecting blog posts and projects
 
-## Phase 3 - Real Applications
-**Goal: Show problem-solving depth substantive projects**
+## Phase 3 - Deployment & Operations - Next
+**Goal: Get a working website online, and show DevOps and system thinking.**
 
-- Bus web app MVP
+- Production build passing (fix tsconfig and lint errors)
+- Dockerisation
+- Self-hosting on Debian
+- Cloudflare Tunnel and the alfiequinn.com domain
+- (Optional) CI pipeline
+
+## Phase 4 - Real Applications
+**Goal: Show problem-solving depth with substantive projects.**
+
+- Bus web app MVP ([own repository](https://github.com/alfiequinn/Bus-Web-App))
 - A.I. Project Integration
 - 3D printer project documentation
 - Real-world debugging writeups
-
-## Phase 4 - Deployment & Operations
-**Goal: Show DevOps and system thinking.**
-
-- Dockerisation
-- Self-hosting on Debian
-- Cloudflare Tunnel
-- (Optional) CI pipeline
 
 ## Phase 5 - Tooling & Automation
 **Goal: Reduce friction and show product thinking.**
 
 - Internal blog authoring tool
 - Image upload helper
-- Plublishing automation (maybe fast-api)
+- Publishing automation (maybe FastAPI)
 
 ## Phase 6 - Hardware Integration & Experiments
 **Goal: Tie software + hardware together**
