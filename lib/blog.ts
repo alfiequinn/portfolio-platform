@@ -61,3 +61,18 @@ export async function getPostSourceBySlug(slug: string): Promise<string> {
   const fullPath = path.join(BLOG_DIR, filename);
   return fs.readFile(fullPath, "utf8");
 }
+
+/**
+ * Posts related to a project: any post tagged with the project's slug
+ * (e.g. "3d-printer"), or whose `project` frontmatter names it. Case-insensitive.
+ * Newest first, same as getAllPostMeta.
+ */
+export async function getPostsForProject(projectSlug: string): Promise<BlogPostMeta[]> {
+  const slug = projectSlug.toLowerCase();
+  const posts = await getAllPostMeta();
+  return posts.filter(
+    (p) =>
+      p.tags?.some((t) => t.toLowerCase() === slug) ||
+      p.project?.toLowerCase() === slug
+  );
+}
