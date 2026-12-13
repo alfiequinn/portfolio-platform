@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { Roadmap } from "@/components/Roadmap";
+import { projects } from "@/content/projects";
 
 export default function Home() {
   return (
@@ -11,10 +13,15 @@ export default function Home() {
 
       <section className="mt-8">
         <h2 className="text-xl font-semibold">Projects</h2>
+        {/* Driven by content/projects.ts, so new projects show up here automatically */}
         <ul className="mt-2 list-inside list-disc">
-          <li>Portfolio Platform (this site)</li>
-          <li>Bus Web App (in progress)</li>
-          <li>3D Printer Monitoring & Mods</li>
+          {projects.map((p) => (
+            <li key={p.slug}>
+              <Link href={`/projects/${p.slug}`} className="transition-colors hover:text-accent-fg">
+                {p.title}
+              </Link>
+            </li>
+          ))}
         </ul>
       </section>
 

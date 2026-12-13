@@ -33,5 +33,36 @@ export const projects: Project[] = [
     tech: ["Raspberry Pi", "Linux"],
     status: "planned",
   },
+  {
+    slug: "track-layout-generator",
+    title: "Model Railway Track Layout Generator",
+    shortDescription:
+      "My dissertation: Monte Carlo tree search that builds model railway layouts from a box of track pieces.",
+    tech: ["Python", "Monte Carlo Tree Search", "NetworkX", "Matplotlib"],
+    status: "in-progress",
+  },
+  {
+    slug: "gaming-pc",
+    title: "Custom-Built Gaming PC",
+    shortDescription:
+      "My self-built Ryzen and Radeon gaming rig, and the hunt for its crashes and GPU timeouts.",
+    tech: ["Ryzen 7 5800X", "Radeon RX 7700 XT", "Windows 11", "HWiNFO", "WinDbg"],
+    status: "in-progress",
+  },
+  {
+    slug: "optiplex-server",
+    title: "Dell OptiPlex Server",
+    shortDescription:
+      "A Dell OptiPlex turned home server, set to run Debian and host AQ-Base and my other apps.",
+    tech: ["Debian", "Docker", "Cloudflare Tunnel"],
+    status: "planned",
+  },
+  {
+    slug: "cooking-recipes",
+    title: "Cooking Recipes",
+    shortDescription: "Some cooking recipes I've done for fun.",
+    tech: ["Cooking"],
+    status: "in-progress",
+  },
 ];
 
